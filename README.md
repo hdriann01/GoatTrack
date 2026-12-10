@@ -12,15 +12,6 @@ Collar merekam gerakan dan mengirim berkas CSV melalui Wi-Fi. FastAPI menjalanka
 | [SC](SC/) | Notebook persiapan data, pelatihan Random Forest, dan hasil evaluasi |
 | [IoT](IoT/) | Firmware logger collar, contoh konfigurasi, dan bukti pengujian |
 
-## Kontribusi tim
-
-| Anggota | Bidang kontribusi |
-| --- | --- |
-| Hadrian | Pengembangan SE bersama tim. Pengerjaan SC bersama Siti Rahmadani Sofyan. |
-| Siti Rahmadani Sofyan | Pengembangan SE bersama tim. Pengerjaan SC bersama Hadrian. |
-| Razul | Pengembangan SE bersama tim. Pengerjaan IoT bersama Gad. |
-| Gad | Pengembangan SE bersama tim, termasuk tampilan awal aplikasi yang masih statis. Pengerjaan IoT bersama Razul. |
-
 ## Panduan menjalankan proyek
 
 - **SE** · Ikuti [panduan Flutter](SE/GoatTrack/PANDUAN_MENJALANKAN.md), [panduan FastAPI](SE/GoatTrack_FastAPI/README.md), dan [panduan MariaDB](SE/database/README.md). Salin `.env.example` menjadi `.env` di folder backend dan isi konfigurasi lokal.
