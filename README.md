@@ -20,4 +20,4 @@ Collar merekam gerakan dan mengirim berkas CSV melalui Wi-Fi. FastAPI menjalanka
 - **SC** · Buka [paket awal](SC/arsip-notebook-lama/) atau [paket setelah evaluasi](SC/pelatihan-dataset-setelah-evaluasi/). [Indeks SC](SC/) memuat sumber dataset dan petunjuk Git LFS.
 - **IoT** · Ikuti [panduan firmware](IoT/README.md) untuk menyiapkan konfigurasi lokal dari `UploadConfig.example.h`.
 
-Video mentah pengamatan, video Expo, APK, dan berkas runtime dikelola di arsip proyek.
+[Rekaman mentah GT_00022](https://github.com/hdriann01/GoatTrack/releases/tag/sc-rekaman-gt00022) tersedia di GitHub Releases. Video Expo, APK, dan berkas runtime dikelola di arsip proyek.
