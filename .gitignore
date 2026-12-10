@@ -1,0 +1,27 @@
+# Konfigurasi lokal
+.env
+.env.*
+!.env.example
+UploadConfig.h
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# Hasil build, data, dan runtime
+.venv/
+__pycache__/
+.pytest_cache/
+.dart_tool/
+.gradle/
+build/
+logs/
+private_storage/
+data/eksternal/
+data/pembanding/
+*.apk
+*.mp4
+*.mov
+SC/hasil/preparasi/
+SC/hasil/pelatihan/**/prediksi_*
+SC/hasil/pelatihan/**/*.joblib
