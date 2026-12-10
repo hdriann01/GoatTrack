@@ -1,0 +1,6 @@
+SUMBER ASLI - MASIH DIPAKAI
+CSV, META, dan video di folder sumber tetap diperlukan untuk QC gabungan dan video acuan.
+CSV gabungan tidak menggantikan bukti META sumber.
+Lokasi sumber dibaca dari laporan penggabungan dan config/gabungan.json.
+Video tambahan yang tidak ada di laptop dapat ditinjau manual sesuai panduan.
+Jangan hapus sumber aktif atau mengubah META menjadi COMPLETE.

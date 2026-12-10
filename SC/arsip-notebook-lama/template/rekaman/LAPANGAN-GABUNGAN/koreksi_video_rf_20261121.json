@@ -1,0 +1,25 @@
+{
+  "session_id": "LAPANGAN-GABUNGAN",
+  "video": "data/rekaman/LAPANGAN-GT00022/GT_00022.mp4",
+  "video_block": "B01",
+  "video_size_bytes": 6994938656,
+  "basis_waktu": "detik sejak awal video B01",
+  "koreksi": [
+    {
+      "window_id": "W000391",
+      "awal_s": 1955,
+      "akhir_s": 1960,
+      "label_awal": "Tidak Aktif",
+      "label_audit": "AMBIGU/DROP",
+      "bukti": "Kotak biru terlihat di tangan orang dari 1955.5 sampai 1959.5 detik pada cuplikan per 0.5 detik."
+    },
+    {
+      "window_id": "W001107",
+      "awal_s": 5535,
+      "akhir_s": 5540,
+      "label_awal": "Tidak Aktif",
+      "label_audit": "Makan/Merumput",
+      "bukti": "Pemakai kotak biru memasukkan kepala ke pakan hijau dan mengangkat kepala dari bak pakan menjelang akhir potongan."
+    }
+  ]
+}

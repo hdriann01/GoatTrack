@@ -1,0 +1,22 @@
+{
+  "session_id": "CONTOH-GABUNGAN",
+  "role": "dataset",
+  "source_kind": "real_field",
+  "goat_id": "",
+  "device_id": "",
+  "recording_date": "",
+  "csv_path": "data/gabungan/CONTOH/gabungan.csv",
+  "video_path": "",
+  "qc_reviewed": false,
+  "sync_reviewed": false,
+  "sync_uncertainty_s": null,
+  "groups_reviewed": false,
+  "observed_start_at": "",
+  "observed_start_uncertainty_s": null,
+  "observed_time_reviewed": false,
+  "observed_time_notes": "",
+  "interrupted_capture_reviewed": false,
+  "interrupted_capture_notes": "",
+  "capture_layout": "combined",
+  "combined_profile_path": "config/contoh_gabungan.json"
+}

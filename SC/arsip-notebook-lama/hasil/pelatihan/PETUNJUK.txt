@@ -1,0 +1,4 @@
+Folder model dan evaluasi tersimpan.
+Hasil lama tetap menjadi riwayat dengan identitas dan hash sumber saat dibuat.
+Jangan menganggap model lama sebagai hasil pelatihan dataset gabungan.
+Eksperimen gabungan menghasilkan folder hasil baru setelah notebook dijalankan.

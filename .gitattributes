@@ -1,0 +1,26 @@
+* text=auto
+*.pdf -text -diff
+*.mat -text
+*.joblib -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2017/G1.csv filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2017/G1.mat filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2017/G2.csv filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2017/G2.mat filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2017/G3.csv filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2017/G3.mat filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2017/G4.csv filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2017/G4.mat filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2018/G2-posD.csv filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2018/G3-posD.csv filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2018/G4-posD.csv filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/eksternal/Kamminga2018/G5-posD.csv filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/gabungan/GT00022_GT00006/GT_00022_GT_00006_GABUNGAN.csv filter=lfs diff=lfs merge=lfs -text
+/SC/arsip-notebook-lama/data/rekaman/LAPANGAN-GT00022/GT_00022.csv filter=lfs diff=lfs merge=lfs -text
+/SC/pelatihan-dataset-setelah-evaluasi/data/eksternal/Kamminga2017/G1.csv filter=lfs diff=lfs merge=lfs -text
+/SC/pelatihan-dataset-setelah-evaluasi/data/eksternal/Kamminga2017/G2.csv filter=lfs diff=lfs merge=lfs -text
+/SC/pelatihan-dataset-setelah-evaluasi/data/eksternal/Kamminga2017/G3.csv filter=lfs diff=lfs merge=lfs -text
+/SC/pelatihan-dataset-setelah-evaluasi/data/eksternal/Kamminga2017/G4.csv filter=lfs diff=lfs merge=lfs -text
+/SC/pelatihan-dataset-setelah-evaluasi/data/eksternal/Kamminga2018/G2-posD.csv filter=lfs diff=lfs merge=lfs -text
+/SC/pelatihan-dataset-setelah-evaluasi/data/eksternal/Kamminga2018/G3-posD.csv filter=lfs diff=lfs merge=lfs -text
+/SC/pelatihan-dataset-setelah-evaluasi/data/eksternal/Kamminga2018/G4-posD.csv filter=lfs diff=lfs merge=lfs -text
+/SC/pelatihan-dataset-setelah-evaluasi/data/eksternal/Kamminga2018/G5-posD.csv filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,8 @@
+session_id,marker_id,sensor_timestamp_ms,video_time_s,role,block_id
+LAPANGAN-GABUNGAN,calon_awal,175494,87,anchor,B01
+LAPANGAN-GABUNGAN,calon_check_073455,27298771,27295,check,B01
+LAPANGAN-GABUNGAN,calon_akhir,38003334,38033,anchor,B01
+LAPANGAN-GABUNGAN,lanjutan_awal,38180610,38167,anchor,B02
+LAPANGAN-GABUNGAN,lanjutan_awal_2,38182650,38169,check,B02
+LAPANGAN-GABUNGAN,lanjutan_akhir,74170090,74157,anchor,B02
+LAPANGAN-GABUNGAN,lanjutan_akhir_2,74171970,74159,check,B02

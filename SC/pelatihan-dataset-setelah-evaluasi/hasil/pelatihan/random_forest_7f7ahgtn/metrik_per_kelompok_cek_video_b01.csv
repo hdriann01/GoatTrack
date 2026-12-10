@@ -1,0 +1,13 @@
+model,kelompok,window,jumlah_kelas_acuan,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,classification_mAP
+Lama,bak_akhir,3,1,1.0,1.0,1.0,1.0,1.0,
+Lama,bak_awal,4,1,0.25,0.25,1.0,0.25,0.4,
+Lama,bak_tengah,4,1,1.0,1.0,1.0,1.0,1.0,
+Lama,lirikan_depan_kandang,1,1,1.0,1.0,1.0,1.0,1.0,
+Lama,pakan_luar,2,1,1.0,1.0,1.0,1.0,1.0,
+Lama,rebah_di_batu,2,1,1.0,1.0,1.0,1.0,1.0,
+Baru,bak_akhir,3,1,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333,0.5,
+Baru,bak_awal,4,1,0.5,0.5,1.0,0.5,0.6666666666666666,
+Baru,bak_tengah,4,1,1.0,1.0,1.0,1.0,1.0,
+Baru,lirikan_depan_kandang,1,1,1.0,1.0,1.0,1.0,1.0,
+Baru,pakan_luar,2,1,0.0,0.0,0.0,0.0,0.0,
+Baru,rebah_di_batu,2,1,1.0,1.0,1.0,1.0,1.0,

@@ -1,0 +1,1145 @@
+{
+  "dataset_publik": {
+    "doi": "https://doi.org/10.17026/dans-zp6-fmna",
+    "license": "CC0",
+    "sha1": {
+      "G1": "f93ce1381e1dea7bca723ea03f98b048f87ef985",
+      "G2": "be7cefa1e1047809db5431bb868a3d80e87bbe18",
+      "G3": "31dd7a3f1f60e8aaf934b04d01e2969259358338",
+      "G4": "3731fcdf3a4e2b112e3af52d296de55333063dae"
+    },
+    "label_map": {
+      "grazing": "Makan/Merumput",
+      "walking": "Berjalan",
+      "lying": "Tidak Aktif",
+      "standing": "Tidak Aktif",
+      "running": "Berlari",
+      "fighting": "Berkelahi"
+    },
+    "median_acc_stationary_ms2": {
+      "G1": 10.627086468022362,
+      "G2": 9.992565535429328,
+      "G3": 9.85876288516465,
+      "G4": 9.866826983437988
+    },
+    "jumlah_window": 7102,
+    "dukungan_label": {
+      "Berjalan": {
+        "G1": 217,
+        "G2": 239,
+        "G3": 217,
+        "G4": 180
+      },
+      "Berkelahi": {
+        "G1": 0,
+        "G2": 4,
+        "G3": 2,
+        "G4": 22
+      },
+      "Berlari": {
+        "G1": 11,
+        "G2": 20,
+        "G3": 0,
+        "G4": 1
+      },
+      "Makan/Merumput": {
+        "G1": 475,
+        "G2": 327,
+        "G3": 557,
+        "G4": 221
+      },
+      "Tidak Aktif": {
+        "G1": 880,
+        "G2": 1098,
+        "G3": 1042,
+        "G4": 1589
+      }
+    }
+  },
+  "dataset_lokal": {
+    "asal_usulan_train": 4408,
+    "asal_usulan_test": 1150,
+    "jumlah_train": 6601,
+    "jumlah_test": 1767
+  },
+  "parameter": {
+    "lokal": [
+      0.0,
+      1.0,
+      2
+    ],
+    "publik": [
+      1.0,
+      1.0,
+      2
+    ],
+    "gabungan": [
+      0.5,
+      1.0,
+      2
+    ],
+    "gabungan_bobot_anotasi": [
+      0.5,
+      0.15,
+      2
+    ],
+    "gabungan_prioritas_publik": [
+      0.8,
+      0.15,
+      2
+    ],
+    "publik_10_persen": [
+      0.1,
+      1.0,
+      2
+    ],
+    "publik_25_persen": [
+      0.25,
+      1.0,
+      2
+    ],
+    "publik_10_persen_daun_8": [
+      0.1,
+      1.0,
+      8
+    ],
+    "publik_25_persen_daun_8": [
+      0.25,
+      1.0,
+      8
+    ]
+  },
+  "urutan_label": [
+    "Makan/Merumput",
+    "Berjalan",
+    "Tidak Aktif",
+    "Berlari",
+    "Berkelahi"
+  ],
+  "hasil_validasi": {
+    "lokal": {
+      "validasi_lokal": {
+        "windows": 6601,
+        "accuracy": 0.4338736555067414,
+        "macro_f1": 0.25319245256381284,
+        "balanced_accuracy": 0.25615503191530414,
+        "recall": {
+          "Makan/Merumput": 0.5467957584140156,
+          "Berjalan": 0.2924935289042278,
+          "Tidak Aktif": 0.13089005235602094,
+          "Berlari": 0.1411042944785276,
+          "Berkelahi": 0.1694915254237288
+        },
+        "confusion_matrix": [
+          [
+            2372,
+            1125,
+            695,
+            57,
+            89
+          ],
+          [
+            611,
+            339,
+            138,
+            24,
+            47
+          ],
+          [
+            443,
+            193,
+            100,
+            14,
+            14
+          ],
+          [
+            52,
+            50,
+            22,
+            23,
+            16
+          ],
+          [
+            61,
+            51,
+            20,
+            15,
+            30
+          ]
+        ]
+      },
+      "validasi_publik_per_kambing": {
+        "windows": 7102,
+        "accuracy": 0.1488313151225007,
+        "macro_f1": 0.17061577214916762,
+        "balanced_accuracy": 0.45175600970631447,
+        "recall": {
+          "Makan/Merumput": 0.4835443037974684,
+          "Berjalan": 0.2719812426729191,
+          "Tidak Aktif": 0.0032545020611846388,
+          "Berlari": 1.0,
+          "Berkelahi": 0.5
+        },
+        "confusion_matrix": [
+          [
+            764,
+            658,
+            1,
+            38,
+            119
+          ],
+          [
+            401,
+            232,
+            0,
+            105,
+            115
+          ],
+          [
+            4389,
+            201,
+            15,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            3,
+            1,
+            0,
+            10,
+            14
+          ]
+        ]
+      }
+    },
+    "publik": {
+      "validasi_lokal": {
+        "windows": 6601,
+        "accuracy": 0.18709286471746706,
+        "macro_f1": 0.12808774013726126,
+        "balanced_accuracy": 0.20677801403826512,
+        "recall": {
+          "Makan/Merumput": 0.12263715998155832,
+          "Berjalan": 0.1095772217428818,
+          "Tidak Aktif": 0.7395287958115183,
+          "Berlari": 0.0,
+          "Berkelahi": 0.062146892655367235
+        },
+        "confusion_matrix": [
+          [
+            532,
+            442,
+            3355,
+            0,
+            9
+          ],
+          [
+            168,
+            127,
+            862,
+            0,
+            2
+          ],
+          [
+            110,
+            85,
+            565,
+            0,
+            4
+          ],
+          [
+            12,
+            47,
+            97,
+            0,
+            7
+          ],
+          [
+            8,
+            41,
+            117,
+            0,
+            11
+          ]
+        ]
+      },
+      "validasi_publik_per_kambing": {
+        "windows": 7102,
+        "accuracy": 0.7704871867079696,
+        "macro_f1": 0.5895550845303038,
+        "balanced_accuracy": 0.5687758096160411,
+        "recall": {
+          "Makan/Merumput": 0.3430379746835443,
+          "Berjalan": 0.6025791324736225,
+          "Tidak Aktif": 0.9518333694944674,
+          "Berlari": 0.625,
+          "Berkelahi": 0.32142857142857145
+        },
+        "confusion_matrix": [
+          [
+            542,
+            408,
+            630,
+            0,
+            0
+          ],
+          [
+            118,
+            514,
+            217,
+            0,
+            4
+          ],
+          [
+            218,
+            4,
+            4387,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            12
+          ],
+          [
+            3,
+            10,
+            1,
+            5,
+            9
+          ]
+        ]
+      }
+    },
+    "gabungan": {
+      "validasi_lokal": {
+        "windows": 6601,
+        "accuracy": 0.45371913346462656,
+        "macro_f1": 0.24355788323856528,
+        "balanced_accuracy": 0.241344633375364,
+        "recall": {
+          "Makan/Merumput": 0.590825265099124,
+          "Berjalan": 0.270060396893874,
+          "Tidak Aktif": 0.10078534031413612,
+          "Berlari": 0.09815950920245399,
+          "Berkelahi": 0.14689265536723164
+        },
+        "confusion_matrix": [
+          [
+            2563,
+            1014,
+            643,
+            50,
+            68
+          ],
+          [
+            666,
+            313,
+            121,
+            20,
+            39
+          ],
+          [
+            477,
+            183,
+            77,
+            8,
+            19
+          ],
+          [
+            59,
+            54,
+            19,
+            16,
+            15
+          ],
+          [
+            64,
+            62,
+            16,
+            9,
+            26
+          ]
+        ]
+      },
+      "validasi_publik_per_kambing": {
+        "windows": 7102,
+        "accuracy": 0.663052661222191,
+        "macro_f1": 0.5739759358313904,
+        "balanced_accuracy": 0.5875699033317168,
+        "recall": {
+          "Makan/Merumput": 0.720253164556962,
+          "Berjalan": 0.5732708089097304,
+          "Tidak Aktif": 0.6621826860490345,
+          "Berlari": 0.625,
+          "Berkelahi": 0.35714285714285715
+        },
+        "confusion_matrix": [
+          [
+            1138,
+            380,
+            62,
+            0,
+            0
+          ],
+          [
+            358,
+            489,
+            0,
+            0,
+            6
+          ],
+          [
+            1551,
+            6,
+            3052,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            12
+          ],
+          [
+            5,
+            5,
+            0,
+            8,
+            10
+          ]
+        ]
+      }
+    },
+    "gabungan_bobot_anotasi": {
+      "validasi_lokal": {
+        "windows": 6601,
+        "accuracy": 0.4211483108619906,
+        "macro_f1": 0.24614615828592687,
+        "balanced_accuracy": 0.282081674501485,
+        "recall": {
+          "Makan/Merumput": 0.5444905486399262,
+          "Berjalan": 0.15789473684210525,
+          "Tidak Aktif": 0.19240837696335078,
+          "Berlari": 0.2331288343558282,
+          "Berkelahi": 0.2824858757062147
+        },
+        "confusion_matrix": [
+          [
+            2362,
+            700,
+            888,
+            157,
+            231
+          ],
+          [
+            655,
+            183,
+            170,
+            62,
+            89
+          ],
+          [
+            439,
+            95,
+            147,
+            39,
+            44
+          ],
+          [
+            36,
+            28,
+            31,
+            38,
+            30
+          ],
+          [
+            49,
+            27,
+            30,
+            21,
+            50
+          ]
+        ]
+      },
+      "validasi_publik_per_kambing": {
+        "windows": 7102,
+        "accuracy": 0.6834694452266967,
+        "macro_f1": 0.5976404413565641,
+        "balanced_accuracy": 0.6141677598723243,
+        "recall": {
+          "Makan/Merumput": 0.7398734177215189,
+          "Berjalan": 0.5732708089097304,
+          "Tidak Aktif": 0.6862660013018008,
+          "Berlari": 0.75,
+          "Berkelahi": 0.32142857142857145
+        },
+        "confusion_matrix": [
+          [
+            1169,
+            339,
+            72,
+            0,
+            0
+          ],
+          [
+            359,
+            489,
+            0,
+            0,
+            5
+          ],
+          [
+            1440,
+            1,
+            3163,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            24,
+            8
+          ],
+          [
+            5,
+            7,
+            0,
+            7,
+            9
+          ]
+        ]
+      }
+    },
+    "gabungan_prioritas_publik": {
+      "validasi_lokal": {
+        "windows": 6601,
+        "accuracy": 0.33752461748219964,
+        "macro_f1": 0.2161700112164003,
+        "balanced_accuracy": 0.2948950700376135,
+        "recall": {
+          "Makan/Merumput": 0.40525587828492393,
+          "Berjalan": 0.13891285591026747,
+          "Tidak Aktif": 0.2526178010471204,
+          "Berlari": 0.2822085889570552,
+          "Berkelahi": 0.3954802259887006
+        },
+        "confusion_matrix": [
+          [
+            1758,
+            595,
+            1172,
+            369,
+            444
+          ],
+          [
+            492,
+            161,
+            224,
+            116,
+            166
+          ],
+          [
+            337,
+            87,
+            193,
+            74,
+            73
+          ],
+          [
+            32,
+            10,
+            30,
+            46,
+            45
+          ],
+          [
+            35,
+            14,
+            29,
+            29,
+            70
+          ]
+        ]
+      },
+      "validasi_publik_per_kambing": {
+        "windows": 7102,
+        "accuracy": 0.7103632779498733,
+        "macro_f1": 0.5537369982290443,
+        "balanced_accuracy": 0.5749358602427128,
+        "recall": {
+          "Makan/Merumput": 0.620253164556962,
+          "Berjalan": 0.5685814771395076,
+          "Tidak Aktif": 0.7706660880885224,
+          "Berlari": 0.59375,
+          "Berkelahi": 0.32142857142857145
+        },
+        "confusion_matrix": [
+          [
+            980,
+            369,
+            230,
+            0,
+            1
+          ],
+          [
+            319,
+            485,
+            37,
+            0,
+            12
+          ],
+          [
+            1030,
+            2,
+            3552,
+            0,
+            25
+          ],
+          [
+            0,
+            0,
+            0,
+            19,
+            13
+          ],
+          [
+            4,
+            7,
+            1,
+            7,
+            9
+          ]
+        ]
+      }
+    },
+    "publik_10_persen": {
+      "validasi_lokal": {
+        "windows": 6601,
+        "accuracy": 0.5156794425087108,
+        "macro_f1": 0.23932725082809525,
+        "balanced_accuracy": 0.2330463219302275,
+        "recall": {
+          "Makan/Merumput": 0.7095435684647303,
+          "Berjalan": 0.2070750647109577,
+          "Tidak Aktif": 0.07329842931937172,
+          "Berlari": 0.0736196319018405,
+          "Berkelahi": 0.1016949152542373
+        },
+        "confusion_matrix": [
+          [
+            3078,
+            784,
+            393,
+            36,
+            47
+          ],
+          [
+            821,
+            240,
+            54,
+            14,
+            30
+          ],
+          [
+            577,
+            115,
+            56,
+            6,
+            10
+          ],
+          [
+            74,
+            56,
+            12,
+            12,
+            9
+          ],
+          [
+            88,
+            52,
+            12,
+            7,
+            18
+          ]
+        ]
+      },
+      "validasi_publik_per_kambing": {
+        "windows": 7102,
+        "accuracy": 0.6209518445508307,
+        "macro_f1": 0.553130965685707,
+        "balanced_accuracy": 0.5766970939524427,
+        "recall": {
+          "Makan/Merumput": 0.720253164556962,
+          "Berjalan": 0.5861664712778429,
+          "Tidak Aktif": 0.594922976784552,
+          "Berlari": 0.625,
+          "Berkelahi": 0.35714285714285715
+        },
+        "confusion_matrix": [
+          [
+            1138,
+            371,
+            70,
+            0,
+            1
+          ],
+          [
+            343,
+            500,
+            0,
+            1,
+            9
+          ],
+          [
+            1860,
+            7,
+            2742,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            12
+          ],
+          [
+            3,
+            7,
+            0,
+            8,
+            10
+          ]
+        ]
+      }
+    },
+    "publik_25_persen": {
+      "validasi_lokal": {
+        "windows": 6601,
+        "accuracy": 0.4900772610210574,
+        "macro_f1": 0.232499887383101,
+        "balanced_accuracy": 0.22764406525692676,
+        "recall": {
+          "Makan/Merumput": 0.6641309359151683,
+          "Berjalan": 0.23209663503019845,
+          "Tidak Aktif": 0.07329842931937172,
+          "Berlari": 0.06134969325153374,
+          "Berkelahi": 0.10734463276836158
+        },
+        "confusion_matrix": [
+          [
+            2881,
+            866,
+            500,
+            31,
+            60
+          ],
+          [
+            777,
+            269,
+            76,
+            16,
+            21
+          ],
+          [
+            548,
+            135,
+            56,
+            9,
+            16
+          ],
+          [
+            70,
+            57,
+            16,
+            10,
+            10
+          ],
+          [
+            80,
+            54,
+            15,
+            9,
+            19
+          ]
+        ]
+      },
+      "validasi_publik_per_kambing": {
+        "windows": 7102,
+        "accuracy": 0.6409462123345536,
+        "macro_f1": 0.5662455599260188,
+        "balanced_accuracy": 0.581191295753104,
+        "recall": {
+          "Makan/Merumput": 0.7322784810126582,
+          "Berjalan": 0.5662368112543963,
+          "Tidak Aktif": 0.6252983293556086,
+          "Berlari": 0.625,
+          "Berkelahi": 0.35714285714285715
+        },
+        "confusion_matrix": [
+          [
+            1157,
+            362,
+            61,
+            0,
+            0
+          ],
+          [
+            363,
+            483,
+            0,
+            0,
+            7
+          ],
+          [
+            1724,
+            2,
+            2882,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            12
+          ],
+          [
+            4,
+            7,
+            0,
+            7,
+            10
+          ]
+        ]
+      }
+    },
+    "publik_10_persen_daun_8": {
+      "validasi_lokal": {
+        "windows": 6601,
+        "accuracy": 0.3813058627480685,
+        "macro_f1": 0.2443901443914859,
+        "balanced_accuracy": 0.2855555067708329,
+        "recall": {
+          "Makan/Merumput": 0.45850622406639,
+          "Berjalan": 0.25884383088869717,
+          "Tidak Aktif": 0.1793193717277487,
+          "Berlari": 0.2147239263803681,
+          "Berkelahi": 0.3163841807909605
+        },
+        "confusion_matrix": [
+          [
+            1989,
+            1062,
+            902,
+            166,
+            219
+          ],
+          [
+            520,
+            300,
+            187,
+            57,
+            95
+          ],
+          [
+            371,
+            175,
+            137,
+            39,
+            42
+          ],
+          [
+            41,
+            33,
+            19,
+            35,
+            35
+          ],
+          [
+            49,
+            37,
+            15,
+            20,
+            56
+          ]
+        ]
+      },
+      "validasi_publik_per_kambing": {
+        "windows": 7102,
+        "accuracy": 0.6472824556462968,
+        "macro_f1": 0.5601074616035486,
+        "balanced_accuracy": 0.6173778894832489,
+        "recall": {
+          "Makan/Merumput": 0.7284810126582278,
+          "Berjalan": 0.5615474794841735,
+          "Tidak Aktif": 0.6361466695595573,
+          "Berlari": 0.625,
+          "Berkelahi": 0.5357142857142857
+        },
+        "confusion_matrix": [
+          [
+            1151,
+            350,
+            69,
+            0,
+            10
+          ],
+          [
+            345,
+            479,
+            0,
+            1,
+            28
+          ],
+          [
+            1665,
+            5,
+            2932,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            12
+          ],
+          [
+            4,
+            3,
+            0,
+            6,
+            15
+          ]
+        ]
+      }
+    },
+    "publik_25_persen_daun_8": {
+      "validasi_lokal": {
+        "windows": 6601,
+        "accuracy": 0.36994394788668383,
+        "macro_f1": 0.24827976982999306,
+        "balanced_accuracy": 0.2980269359527494,
+        "recall": {
+          "Makan/Merumput": 0.433840479483633,
+          "Berjalan": 0.26488352027610007,
+          "Tidak Aktif": 0.19895287958115182,
+          "Berlari": 0.27607361963190186,
+          "Berkelahi": 0.3163841807909605
+        },
+        "confusion_matrix": [
+          [
+            1882,
+            1079,
+            958,
+            168,
+            251
+          ],
+          [
+            489,
+            307,
+            205,
+            62,
+            96
+          ],
+          [
+            344,
+            180,
+            152,
+            41,
+            47
+          ],
+          [
+            35,
+            28,
+            23,
+            45,
+            32
+          ],
+          [
+            44,
+            38,
+            19,
+            20,
+            56
+          ]
+        ]
+      },
+      "validasi_publik_per_kambing": {
+        "windows": 7102,
+        "accuracy": 0.6715009856378485,
+        "macro_f1": 0.5633704772935255,
+        "balanced_accuracy": 0.6185623957567014,
+        "recall": {
+          "Makan/Merumput": 0.7386075949367089,
+          "Berjalan": 0.5638921453692849,
+          "Tidak Aktif": 0.6697765241917987,
+          "Berlari": 0.65625,
+          "Berkelahi": 0.4642857142857143
+        },
+        "confusion_matrix": [
+          [
+            1167,
+            349,
+            54,
+            0,
+            10
+          ],
+          [
+            348,
+            481,
+            0,
+            2,
+            22
+          ],
+          [
+            1510,
+            4,
+            3087,
+            2,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            21,
+            11
+          ],
+          [
+            3,
+            5,
+            0,
+            7,
+            13
+          ]
+        ]
+      }
+    }
+  },
+  "kandidat_terpilih": "lokal",
+  "test_internal_lokal": {
+    "awal": {
+      "windows": 1767,
+      "accuracy": 0.4855687606112054,
+      "macro_f1": 0.29335908698051294,
+      "balanced_accuracy": 0.299753404699677,
+      "recall": {
+        "Makan/Merumput": 0.625438596491228,
+        "Berjalan": 0.32371794871794873,
+        "Tidak Aktif": 0.0891089108910891,
+        "Berlari": 0.23636363636363636,
+        "Berkelahi": 0.22413793103448276
+      },
+      "confusion_matrix": [
+        [
+          713,
+          286,
+          106,
+          7,
+          28
+        ],
+        [
+          145,
+          101,
+          36,
+          12,
+          18
+        ],
+        [
+          119,
+          53,
+          18,
+          2,
+          10
+        ],
+        [
+          17,
+          10,
+          4,
+          13,
+          11
+        ],
+        [
+          15,
+          17,
+          1,
+          12,
+          13
+        ]
+      ]
+    },
+    "kandidat_terpilih": {
+      "windows": 1767,
+      "accuracy": 0.4855687606112054,
+      "macro_f1": 0.29335908698051294,
+      "balanced_accuracy": 0.299753404699677,
+      "recall": {
+        "Makan/Merumput": 0.625438596491228,
+        "Berjalan": 0.32371794871794873,
+        "Tidak Aktif": 0.0891089108910891,
+        "Berlari": 0.23636363636363636,
+        "Berkelahi": 0.22413793103448276
+      },
+      "confusion_matrix": [
+        [
+          713,
+          286,
+          106,
+          7,
+          28
+        ],
+        [
+          145,
+          101,
+          36,
+          12,
+          18
+        ],
+        [
+          119,
+          53,
+          18,
+          2,
+          10
+        ],
+        [
+          17,
+          10,
+          4,
+          13,
+          11
+        ],
+        [
+          15,
+          17,
+          1,
+          12,
+          13
+        ]
+      ]
+    }
+  },
+  "aturan_deployment": "Kandidat campuran harus setidaknya menyamai Macro-F1 dan balanced accuracy awal pada test internal lokal.",
+  "lolos_deployment": false,
+  "sha256_artefak": "89a7a3f9b23ad6a8626a7bef2aa5a1ffdee85beb62bc9a6d7135870d2fa27107"
+}

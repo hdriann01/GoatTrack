@@ -1,0 +1,10 @@
+{
+  "source_annotation_path": "D:\\Kuliah\\Semester 5 (2026)\\Proyek Teknologi Cerdas\\Chapter 1\\Pelatihan Dataset\\template\\rekaman\\LAPANGAN-GT00022\\anotasi.csv",
+  "source_annotation_sha256": "2a621715a83325cb113f254a21b28efc2b82152c53c255409abf0aa17dbb3a95",
+  "imported_rows": 7588,
+  "labels_times_episodes_review_preserved": true,
+  "session_id": "LAPANGAN-GABUNGAN",
+  "notes_empty": true,
+  "source_annotation_path_is_historical": true,
+  "archived_review_history": "riwayat_pemeriksaan.json"
+}

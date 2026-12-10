@@ -1,0 +1,71 @@
+{
+  "schema_version": "goattrack.selection.5class.v1",
+  "selected_model": "random_forest",
+  "selection_basis": "validasi episode lokal dan validasi leave-one-goat-out publik",
+  "frozen_before_test": true,
+  "test_used_for_selection": false,
+  "labels": [
+    "Makan/Merumput",
+    "Berjalan",
+    "Tidak Aktif",
+    "Berlari",
+    "Berkelahi"
+  ],
+  "feature_columns": [
+    "ax_mean",
+    "ax_std",
+    "ax_min",
+    "ax_max",
+    "ax_rms",
+    "ay_mean",
+    "ay_std",
+    "ay_min",
+    "ay_max",
+    "ay_rms",
+    "az_mean",
+    "az_std",
+    "az_min",
+    "az_max",
+    "az_rms",
+    "gx_mean",
+    "gx_std",
+    "gx_min",
+    "gx_max",
+    "gx_rms",
+    "gy_mean",
+    "gy_std",
+    "gy_min",
+    "gy_max",
+    "gy_rms",
+    "gz_mean",
+    "gz_std",
+    "gz_min",
+    "gz_max",
+    "gz_rms",
+    "acc_magnitude_g_mean",
+    "acc_magnitude_g_std",
+    "acc_magnitude_g_min",
+    "acc_magnitude_g_max",
+    "acc_magnitude_g_rms",
+    "gyro_magnitude_dps_mean",
+    "gyro_magnitude_dps_std",
+    "gyro_magnitude_dps_min",
+    "gyro_magnitude_dps_max",
+    "gyro_magnitude_dps_rms"
+  ],
+  "versions": {
+    "python": "3.14.6",
+    "numpy": "2.5.0",
+    "pandas": "3.0.3",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "models": {
+    "random_forest": {
+      "file": "random_forest.joblib",
+      "sha256": "89a7a3f9b23ad6a8626a7bef2aa5a1ffdee85beb62bc9a6d7135870d2fa27107"
+    }
+  },
+  "experiment": "lokal",
+  "experiment_report": "evaluasi_rf_eksternal.json"
+}

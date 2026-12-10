@@ -1,0 +1,5 @@
+DATASET GABUNGAN
+CSV berisi nilai sensor asli dengan nomor sampel dan waktu relatif gabungan.
+laporan_penggabungan.json menyimpan sumber, hash, offset, dan batas pengambilan.
+Kedua berkas wajib tetap berpasangan. Tidak ada META firmware buatan untuk gabungan.
+Notebook memeriksa sumber asli dan menolak window yang melintasi batas alat dimatikan.

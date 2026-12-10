@@ -1,0 +1,31 @@
+{
+  "source_csv_sha256": "23d1469e6d7ce5fbb2235f2c414af11372a6a17958aef9e0b403fde40eef540f",
+  "sync_sha256": "15ba2e79c6e75c1aefb322124e3a2b047900d6586ac6a3901e63c3a7d82f1957",
+  "session_id": "LAPANGAN-GABUNGAN",
+  "window_seconds": 5,
+  "time_basis": "video_reference_combined",
+  "label_rule": "durasi_terlama_per_window",
+  "video_signature": {
+    "capture_layout": "combined",
+    "items": [
+      {
+        "block_id": "B01",
+        "basis": "local_file",
+        "path": "D:\\Kuliah\\Semester 5 (2026)\\Proyek Teknologi Cerdas\\Chapter 1\\Pelatihan Dataset\\data\\rekaman\\LAPANGAN-GT00022\\GT_00022.mp4",
+        "bytes": 6994938656,
+        "mtime_ns": 1794085881536940900,
+        "duration_s": 38093.177,
+        "video_offset_s": 0.0
+      },
+      {
+        "block_id": "B02",
+        "basis": "user_report_external_video",
+        "reference": "Video pasangan GT_00006 pada perangkat terpisah, durasi 10:01:21; switch 00:00:36; ketukan awal 00:01:12/00:01:14 dan akhir 10:01:02/10:01:04. Koreksi pengguna 2026-11-12: tidak ada ketukan tengah. Ketukan pertama tiap pasangan menjadi anchor, kedua menjadi check; pemeriksaan check hanya dekat ujung rekaman. Pasangan penanda dikonfirmasi manual oleh pengguna; berkas tidak tersedia di laptop ini.",
+        "duration_s": 36081.0,
+        "video_offset_s": 38095.0,
+        "inspected_by_program": false
+      }
+    ]
+  },
+  "capture_layout": "combined"
+}

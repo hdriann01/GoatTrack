@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+data/eksternal/**/*.csv
+data/pembanding/*.joblib
+hasil/**

@@ -1,0 +1,45 @@
+{
+  "session_id": "LAPANGAN-GABUNGAN",
+  "manifest_path": "data\\gabungan\\GT00022_GT00006\\laporan_penggabungan.json",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "video_path": "data/rekaman/LAPANGAN-GT00022/GT_00022.mp4",
+      "video_offset_s": 0,
+      "manual_video_duration_s": null,
+      "manual_video_reference": "",
+      "manual_video_reviewed": false
+    },
+    {
+      "block_id": "B02",
+      "video_path": "",
+      "video_offset_s": 38095,
+      "manual_video_duration_s": 36081,
+      "manual_video_reference": "Video pasangan GT_00006 pada perangkat terpisah, durasi 10:01:21; switch 00:00:36; ketukan awal 00:01:12/00:01:14 dan akhir 10:01:02/10:01:04. Koreksi pengguna 2026-11-12: tidak ada ketukan tengah. Ketukan pertama tiap pasangan menjadi anchor, kedua menjadi check; pemeriksaan check hanya dekat ujung rekaman. Pasangan penanda dikonfirmasi manual oleh pengguna; berkas tidak tersedia di laptop ini.",
+      "manual_video_reviewed": true
+    }
+  ],
+  "previous_session_config": {
+    "session_id": "LAPANGAN-GT00022",
+    "role": "dataset",
+    "source_kind": "real_field",
+    "goat_id": "GT-GOAT-01",
+    "device_id": "GT-NODE-01",
+    "recording_date": "2026-11-07",
+    "csv_path": "data/rekaman/LAPANGAN-GT00022/GT_00022.csv",
+    "video_path": "data/rekaman/LAPANGAN-GT00022/GT_00022.mp4",
+    "qc_reviewed": true,
+    "sync_reviewed": true,
+    "sync_uncertainty_s": 0.5,
+    "groups_reviewed": true,
+    "observed_start_at": "",
+    "observed_start_uncertainty_s": true,
+    "observed_time_reviewed": true,
+    "observed_time_notes": "Pengguna: mulai 7 November 2026 sekitar pukul 08.00 WITA; jam pasti dan batas ketidakpastian belum dikonfirmasi.",
+    "interrupted_capture_reviewed": true,
+    "interrupted_capture_notes": "GT_00022 berakhir sebelum rencana firmware 12 jam. META asli masih RECORDING; prefix cocok pada pemeriksaan sebelumnya. Review ekor dan video masih perlu dilakukan."
+  },
+  "time_basis": "Satu garis waktu video acuan; offset B02 dibulatkan ke batas 5 detik sesudah video acuan B01.",
+  "marker_units": "sensor_timestamp_ms pada CSV gabungan; video_time_s pada garis waktu acuan gabungan.",
+  "legacy_marker_warning": "Timestamp check lama pernah diusulkan dari rumus anchor; independensinya belum dibuktikan program."
+}

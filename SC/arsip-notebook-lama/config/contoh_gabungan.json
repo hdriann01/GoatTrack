@@ -1,0 +1,22 @@
+{
+  "session_id": "CONTOH-GABUNGAN",
+  "manifest_path": "data/gabungan/CONTOH/laporan_penggabungan.json",
+  "blocks": [
+    {
+      "block_id": "B01",
+      "video_path": "",
+      "video_offset_s": 0,
+      "manual_video_reference": "",
+      "manual_video_duration_s": null,
+      "manual_video_reviewed": false
+    },
+    {
+      "block_id": "B02",
+      "video_path": "",
+      "video_offset_s": null,
+      "manual_video_reference": "",
+      "manual_video_duration_s": null,
+      "manual_video_reviewed": false
+    }
+  ]
+}

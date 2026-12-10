@@ -1,0 +1,8 @@
+{
+  "session_id": "LAPANGAN-GABUNGAN",
+  "video_offset_tambahan_s": 38095,
+  "penanda": "sensor_timestamp_ms dan video_time_s pada koordinat gabungan; block_id menentukan pemetaan internal.",
+  "anotasi": "start_time/end_time mengikuti waktu video acuan gabungan; bagian lama tetap sama.",
+  "ready": false,
+  "pending": "Penanda, video acuan manual, dan anotasi tambahan belum diisi."
+}

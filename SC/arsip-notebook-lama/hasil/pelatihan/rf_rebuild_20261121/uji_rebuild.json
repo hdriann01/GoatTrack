@@ -1,0 +1,666 @@
+{
+  "model_version": "rf-4f71f38115c40fbf3809db77809a5c59",
+  "run_manifest_sha256": "e48a98e4856cfdcdc63cc99af8d50a8dc6fcb233268d37f292adae0710d43104",
+  "external_2018": {
+    "windows": 7480,
+    "labels": {
+      "Tidak Aktif": 3300,
+      "Makan/Merumput": 2821,
+      "Berjalan": 1313,
+      "Berlari": 45,
+      "Berkelahi": 1
+    },
+    "groups": [
+      "2018/fG2",
+      "2018/fG3",
+      "2018/fG4",
+      "2018/fG5"
+    ],
+    "models": {
+      "lama": {
+        "accuracy": 0.24197860962566844,
+        "macro_f1_present": 0.14818525192745427,
+        "recall": {
+          "Berjalan": 0.07920792079207921,
+          "Tidak Aktif": 0.016363636363636365,
+          "Makan/Merumput": 0.5707196029776674,
+          "Berlari": 0.9111111111111111,
+          "Berkelahi": 1.0
+        },
+        "counts": {
+          "Berjalan": {
+            "Berjalan": 104,
+            "Berkelahi": 619,
+            "Berlari": 292,
+            "Makan/Merumput": 266,
+            "Tidak Aktif": 32
+          },
+          "Berkelahi": {
+            "Berjalan": 0,
+            "Berkelahi": 1,
+            "Berlari": 0,
+            "Makan/Merumput": 0,
+            "Tidak Aktif": 0
+          },
+          "Berlari": {
+            "Berjalan": 0,
+            "Berkelahi": 1,
+            "Berlari": 41,
+            "Makan/Merumput": 0,
+            "Tidak Aktif": 3
+          },
+          "Makan/Merumput": {
+            "Berjalan": 806,
+            "Berkelahi": 266,
+            "Berlari": 20,
+            "Makan/Merumput": 1610,
+            "Tidak Aktif": 119
+          },
+          "Tidak Aktif": {
+            "Berjalan": 200,
+            "Berkelahi": 3,
+            "Berlari": 0,
+            "Makan/Merumput": 3043,
+            "Tidak Aktif": 54
+          }
+        }
+      },
+      "baru": {
+        "accuracy": 0.825668449197861,
+        "macro_f1_present": 0.7499622190851822,
+        "recall": {
+          "Berjalan": 0.9786747905559787,
+          "Tidak Aktif": 0.873030303030303,
+          "Makan/Merumput": 0.696207018787664,
+          "Berlari": 1.0,
+          "Berkelahi": 1.0
+        },
+        "counts": {
+          "Berjalan": {
+            "Berjalan": 1285,
+            "Berkelahi": 4,
+            "Berlari": 0,
+            "Makan/Merumput": 24,
+            "Tidak Aktif": 0
+          },
+          "Berkelahi": {
+            "Berjalan": 0,
+            "Berkelahi": 1,
+            "Berlari": 0,
+            "Makan/Merumput": 0,
+            "Tidak Aktif": 0
+          },
+          "Berlari": {
+            "Berjalan": 0,
+            "Berkelahi": 0,
+            "Berlari": 45,
+            "Makan/Merumput": 0,
+            "Tidak Aktif": 0
+          },
+          "Makan/Merumput": {
+            "Berjalan": 487,
+            "Berkelahi": 1,
+            "Berlari": 0,
+            "Makan/Merumput": 1964,
+            "Tidak Aktif": 369
+          },
+          "Tidak Aktif": {
+            "Berjalan": 0,
+            "Berkelahi": 0,
+            "Berlari": 0,
+            "Makan/Merumput": 419,
+            "Tidak Aktif": 2881
+          }
+        }
+      }
+    }
+  },
+  "external_by_goat": {
+    "2018/fG2": {
+      "windows": 1675,
+      "labels": {
+        "Makan/Merumput": 977,
+        "Tidak Aktif": 351,
+        "Berjalan": 344,
+        "Berlari": 3
+      },
+      "groups": [
+        "2018/fG2"
+      ],
+      "models": {
+        "lama": {
+          "accuracy": 0.2752238805970149,
+          "macro_f1_present": 0.19298600333748614,
+          "recall": {
+            "Berjalan": 0.18313953488372092,
+            "Tidak Aktif": 0.042735042735042736,
+            "Makan/Merumput": 0.3889457523029683,
+            "Berlari": 1.0
+          },
+          "counts": {
+            "Berjalan": {
+              "Berjalan": 63,
+              "Berkelahi": 206,
+              "Berlari": 48,
+              "Makan/Merumput": 24,
+              "Tidak Aktif": 3
+            },
+            "Berlari": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 3,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 0
+            },
+            "Makan/Merumput": {
+              "Berjalan": 372,
+              "Berkelahi": 185,
+              "Berlari": 13,
+              "Makan/Merumput": 380,
+              "Tidak Aktif": 27
+            },
+            "Tidak Aktif": {
+              "Berjalan": 35,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 301,
+              "Tidak Aktif": 15
+            }
+          }
+        },
+        "baru": {
+          "accuracy": 0.7898507462686567,
+          "macro_f1_present": 0.8546191380363015,
+          "recall": {
+            "Berjalan": 0.9825581395348837,
+            "Tidak Aktif": 0.9572649572649573,
+            "Makan/Merumput": 0.661207778915046,
+            "Berlari": 1.0
+          },
+          "counts": {
+            "Berjalan": {
+              "Berjalan": 338,
+              "Berlari": 0,
+              "Makan/Merumput": 6,
+              "Tidak Aktif": 0
+            },
+            "Berlari": {
+              "Berjalan": 0,
+              "Berlari": 3,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 0
+            },
+            "Makan/Merumput": {
+              "Berjalan": 313,
+              "Berlari": 0,
+              "Makan/Merumput": 646,
+              "Tidak Aktif": 18
+            },
+            "Tidak Aktif": {
+              "Berjalan": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 15,
+              "Tidak Aktif": 336
+            }
+          }
+        }
+      }
+    },
+    "2018/fG3": {
+      "windows": 2388,
+      "labels": {
+        "Makan/Merumput": 1211,
+        "Tidak Aktif": 874,
+        "Berjalan": 298,
+        "Berlari": 5
+      },
+      "groups": [
+        "2018/fG3"
+      ],
+      "models": {
+        "lama": {
+          "accuracy": 0.35887772194304857,
+          "macro_f1_present": 0.17273715914311102,
+          "recall": {
+            "Berjalan": 0.03355704697986577,
+            "Tidak Aktif": 0.016018306636155607,
+            "Makan/Merumput": 0.685383980181668,
+            "Berlari": 0.6
+          },
+          "counts": {
+            "Berjalan": {
+              "Berjalan": 10,
+              "Berkelahi": 151,
+              "Berlari": 84,
+              "Makan/Merumput": 52,
+              "Tidak Aktif": 1
+            },
+            "Berlari": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 3,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 2
+            },
+            "Makan/Merumput": {
+              "Berjalan": 240,
+              "Berkelahi": 69,
+              "Berlari": 7,
+              "Makan/Merumput": 830,
+              "Tidak Aktif": 65
+            },
+            "Tidak Aktif": {
+              "Berjalan": 19,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 841,
+              "Tidak Aktif": 14
+            }
+          }
+        },
+        "baru": {
+          "accuracy": 0.821608040201005,
+          "macro_f1_present": 0.8557793536700627,
+          "recall": {
+            "Berjalan": 0.9530201342281879,
+            "Tidak Aktif": 1.0,
+            "Makan/Merumput": 0.6597853014037985,
+            "Berlari": 1.0
+          },
+          "counts": {
+            "Berjalan": {
+              "Berjalan": 284,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 14,
+              "Tidak Aktif": 0
+            },
+            "Berlari": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 5,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 0
+            },
+            "Makan/Merumput": {
+              "Berjalan": 171,
+              "Berkelahi": 1,
+              "Berlari": 0,
+              "Makan/Merumput": 799,
+              "Tidak Aktif": 240
+            },
+            "Tidak Aktif": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 874
+            }
+          }
+        }
+      }
+    },
+    "2018/fG4": {
+      "windows": 2609,
+      "labels": {
+        "Tidak Aktif": 1469,
+        "Makan/Merumput": 604,
+        "Berjalan": 509,
+        "Berlari": 26,
+        "Berkelahi": 1
+      },
+      "groups": [
+        "2018/fG4"
+      ],
+      "models": {
+        "lama": {
+          "accuracy": 0.16289766193944039,
+          "macro_f1_present": 0.12733130143078814,
+          "recall": {
+            "Berjalan": 0.03143418467583497,
+            "Tidak Aktif": 0.008168822328114363,
+            "Makan/Merumput": 0.6142384105960265,
+            "Berlari": 0.9615384615384616,
+            "Berkelahi": 1.0
+          },
+          "counts": {
+            "Berjalan": {
+              "Berjalan": 16,
+              "Berkelahi": 253,
+              "Berlari": 140,
+              "Makan/Merumput": 73,
+              "Tidak Aktif": 27
+            },
+            "Berkelahi": {
+              "Berjalan": 0,
+              "Berkelahi": 1,
+              "Berlari": 0,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 0
+            },
+            "Berlari": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 25,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 1
+            },
+            "Makan/Merumput": {
+              "Berjalan": 194,
+              "Berkelahi": 12,
+              "Berlari": 0,
+              "Makan/Merumput": 371,
+              "Tidak Aktif": 27
+            },
+            "Tidak Aktif": {
+              "Berjalan": 145,
+              "Berkelahi": 3,
+              "Berlari": 0,
+              "Makan/Merumput": 1309,
+              "Tidak Aktif": 12
+            }
+          }
+        },
+        "baru": {
+          "accuracy": 0.8072058259869682,
+          "macro_f1_present": 0.7936199906931017,
+          "recall": {
+            "Berjalan": 0.9901768172888016,
+            "Tidak Aktif": 0.7385976855003403,
+            "Makan/Merumput": 0.8112582781456954,
+            "Berlari": 1.0,
+            "Berkelahi": 1.0
+          },
+          "counts": {
+            "Berjalan": {
+              "Berjalan": 504,
+              "Berkelahi": 2,
+              "Berlari": 0,
+              "Makan/Merumput": 3,
+              "Tidak Aktif": 0
+            },
+            "Berkelahi": {
+              "Berjalan": 0,
+              "Berkelahi": 1,
+              "Berlari": 0,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 0
+            },
+            "Berlari": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 26,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 0
+            },
+            "Makan/Merumput": {
+              "Berjalan": 3,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 490,
+              "Tidak Aktif": 111
+            },
+            "Tidak Aktif": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 384,
+              "Tidak Aktif": 1085
+            }
+          }
+        }
+      }
+    },
+    "2018/fG5": {
+      "windows": 808,
+      "labels": {
+        "Tidak Aktif": 606,
+        "Berjalan": 162,
+        "Makan/Merumput": 29,
+        "Berlari": 11
+      },
+      "groups": [
+        "2018/fG5"
+      ],
+      "models": {
+        "lama": {
+          "accuracy": 0.08292079207920793,
+          "macro_f1_present": 0.19347474593018096,
+          "recall": {
+            "Berjalan": 0.09259259259259259,
+            "Tidak Aktif": 0.02145214521452145,
+            "Makan/Merumput": 1.0,
+            "Berlari": 0.9090909090909091
+          },
+          "counts": {
+            "Berjalan": {
+              "Berjalan": 15,
+              "Berkelahi": 9,
+              "Berlari": 20,
+              "Makan/Merumput": 117,
+              "Tidak Aktif": 1
+            },
+            "Berlari": {
+              "Berjalan": 0,
+              "Berkelahi": 1,
+              "Berlari": 10,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 0
+            },
+            "Makan/Merumput": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 29,
+              "Tidak Aktif": 0
+            },
+            "Tidak Aktif": {
+              "Berjalan": 1,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 592,
+              "Tidak Aktif": 13
+            }
+          }
+        },
+        "baru": {
+          "accuracy": 0.9715346534653465,
+          "macro_f1_present": 0.9270132243268543,
+          "recall": {
+            "Berjalan": 0.9814814814814815,
+            "Tidak Aktif": 0.966996699669967,
+            "Makan/Merumput": 1.0,
+            "Berlari": 1.0
+          },
+          "counts": {
+            "Berjalan": {
+              "Berjalan": 159,
+              "Berkelahi": 2,
+              "Berlari": 0,
+              "Makan/Merumput": 1,
+              "Tidak Aktif": 0
+            },
+            "Berlari": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 11,
+              "Makan/Merumput": 0,
+              "Tidak Aktif": 0
+            },
+            "Makan/Merumput": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 29,
+              "Tidak Aktif": 0
+            },
+            "Tidak Aktif": {
+              "Berjalan": 0,
+              "Berkelahi": 0,
+              "Berlari": 0,
+              "Makan/Merumput": 20,
+              "Tidak Aktif": 586
+            }
+          }
+        }
+      }
+    }
+  },
+  "goattrack_video_b01": {
+    "windows": 16,
+    "labels": {
+      "Makan/Merumput": 13,
+      "Tidak Aktif": 2,
+      "Berjalan": 1
+    },
+    "groups": [
+      "bak_awal",
+      "rebah_di_batu",
+      "pakan_luar",
+      "bak_tengah",
+      "lirikan_depan_kandang",
+      "bak_akhir"
+    ],
+    "models": {
+      "lama": {
+        "accuracy": 0.8125,
+        "macro_f1_present": 0.7231884057971015,
+        "recall": {
+          "Makan/Merumput": 0.7692307692307693,
+          "Tidak Aktif": 1.0,
+          "Berjalan": 1.0
+        },
+        "counts": {
+          "Berjalan": {
+            "Berjalan": 1,
+            "Makan/Merumput": 0,
+            "Tidak Aktif": 0
+          },
+          "Makan/Merumput": {
+            "Berjalan": 2,
+            "Makan/Merumput": 10,
+            "Tidak Aktif": 1
+          },
+          "Tidak Aktif": {
+            "Berjalan": 0,
+            "Makan/Merumput": 0,
+            "Tidak Aktif": 2
+          }
+        }
+      },
+      "baru": {
+        "accuracy": 0.625,
+        "macro_f1_present": 0.5888888888888889,
+        "recall": {
+          "Makan/Merumput": 0.5384615384615384,
+          "Tidak Aktif": 1.0,
+          "Berjalan": 1.0
+        },
+        "counts": {
+          "Berjalan": {
+            "Berjalan": 1,
+            "Berkelahi": 0,
+            "Makan/Merumput": 0,
+            "Tidak Aktif": 0
+          },
+          "Makan/Merumput": {
+            "Berjalan": 3,
+            "Berkelahi": 1,
+            "Makan/Merumput": 7,
+            "Tidak Aktif": 2
+          },
+          "Tidak Aktif": {
+            "Berjalan": 0,
+            "Berkelahi": 0,
+            "Makan/Merumput": 0,
+            "Tidak Aktif": 2
+          }
+        }
+      }
+    }
+  },
+  "video_audit_sha256": "12d6f1b10f3b425745783e48ea41d657d052f4dbc2375a3411c43e81ec379684",
+  "long_annotated_segments_signal_rule": {
+    "eligible_segments": 0,
+    "maximum_static_fraction": 0,
+    "held_segments": []
+  },
+  "desk_csv": [
+    {
+      "sensor_file_id": 20,
+      "session_id": 10,
+      "old_predictions": {
+        "Makan/Merumput": 719
+      },
+      "new_predicted_windows": 0,
+      "static_fraction": 0.9874826147426982,
+      "new_report": {
+        "accepted_windows": 0,
+        "skipped_windows": 721,
+        "skipped_by_reason": {
+          "window_terpotong_batas_berkas": 2,
+          "sinyal_statis_berkas": 719
+        },
+        "static_window_fraction": 0.9874826147426982,
+        "model_version": "rf-4f71f38115c40fbf3809db77809a5c59"
+      }
+    },
+    {
+      "sensor_file_id": 21,
+      "session_id": 10,
+      "old_predictions": {
+        "Makan/Merumput": 719
+      },
+      "new_predicted_windows": 0,
+      "static_fraction": 0.9791376912378303,
+      "new_report": {
+        "accepted_windows": 0,
+        "skipped_windows": 721,
+        "skipped_by_reason": {
+          "window_terpotong_batas_berkas": 2,
+          "sinyal_statis_berkas": 719
+        },
+        "static_window_fraction": 0.9791376912378303,
+        "model_version": "rf-4f71f38115c40fbf3809db77809a5c59"
+      }
+    },
+    {
+      "sensor_file_id": 23,
+      "session_id": 11,
+      "old_predictions": {
+        "Makan/Merumput": 719
+      },
+      "new_predicted_windows": 0,
+      "static_fraction": 1.0,
+      "new_report": {
+        "accepted_windows": 0,
+        "skipped_windows": 721,
+        "skipped_by_reason": {
+          "window_terpotong_batas_berkas": 2,
+          "sinyal_statis_berkas": 719
+        },
+        "static_window_fraction": 1.0,
+        "model_version": "rf-4f71f38115c40fbf3809db77809a5c59"
+      }
+    },
+    {
+      "sensor_file_id": 24,
+      "session_id": 11,
+      "old_predictions": {
+        "Makan/Merumput": 719
+      },
+      "new_predicted_windows": 0,
+      "static_fraction": 0.9958275382475661,
+      "new_report": {
+        "accepted_windows": 0,
+        "skipped_windows": 721,
+        "skipped_by_reason": {
+          "window_terpotong_batas_berkas": 2,
+          "sinyal_statis_berkas": 719
+        },
+        "static_window_fraction": 0.9958275382475661,
+        "model_version": "rf-4f71f38115c40fbf3809db77809a5c59"
+      }
+    }
+  ]
+}

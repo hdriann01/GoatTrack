@@ -1,0 +1,55 @@
+{
+  "schema_version": "goattrack.concatenated_sensor.v1",
+  "source_kind": "two_real_recording_sessions",
+  "time_basis": "concatenated_relative_sensor_time_not_wall_clock",
+  "session_boundary_interval_ms": 40,
+  "boundary_interval_is_constructed": true,
+  "actual_gap_between_recordings_s": null,
+  "continuous_capture": false,
+  "rows": 1849371,
+  "segments": [
+    {
+      "session_id": "LAPANGAN-GT00022",
+      "source_csv": "D:\\Kuliah\\Semester 5 (2026)\\Proyek Teknologi Cerdas\\Chapter 1\\Pelatihan Dataset\\data\\rekaman\\LAPANGAN-GT00022\\GT_00022.csv",
+      "source_sha256": "be960122a3028467c64728fbacb8071488a086581aa32029fa839dc9208f3908",
+      "source_meta": "D:\\Kuliah\\Semester 5 (2026)\\Proyek Teknologi Cerdas\\Chapter 1\\Pelatihan Dataset\\data\\rekaman\\LAPANGAN-GT00022\\GT_00022_META.txt",
+      "rows": 951009,
+      "original_first_timestamp_ms": 37098,
+      "original_last_timestamp_ms": 38179894,
+      "merged_first_sample_index": 1,
+      "merged_last_sample_index": 951009,
+      "timestamp_offset_ms": 0,
+      "merged_first_timestamp_ms": 37098,
+      "merged_last_timestamp_ms": 38179894,
+      "sample_span_s": 38142.796
+    },
+    {
+      "session_id": "LAPANGAN-GT00006",
+      "source_csv": "D:\\Kuliah\\Semester 5 (2026)\\Proyek Teknologi Cerdas\\Chapter 1\\GT_00006.csv",
+      "source_sha256": "c34319ca46e1781f40e2106c461d34be8d19043c68aebb943ca540729d031721",
+      "source_meta": "D:\\Kuliah\\Semester 5 (2026)\\Proyek Teknologi Cerdas\\Chapter 1\\GT_00006_META.txt",
+      "rows": 898362,
+      "original_first_timestamp_ms": 35239,
+      "original_last_timestamp_ms": 36035195,
+      "merged_first_sample_index": 951010,
+      "merged_last_sample_index": 1849371,
+      "timestamp_offset_ms": 38144695,
+      "merged_first_timestamp_ms": 38179934,
+      "merged_last_timestamp_ms": 74179890,
+      "sample_span_s": 35999.956
+    }
+  ],
+  "merged_sample_span_s": 74142.792,
+  "sum_source_sample_spans_s": 74142.75200000001,
+  "merged_sha256": "23d1469e6d7ce5fbb2235f2c414af11372a6a17958aef9e0b403fde40eef540f",
+  "sensor_values_preserved_exactly": true,
+  "source_annotation_unchanged_sha256": "2a621715a83325cb113f254a21b28efc2b82152c53c255409abf0aa17dbb3a95",
+  "annotation_time_basis": "Original video times retained. No annotation offsets calculated yet.",
+  "sync_policy": "Separate mapping per source session required; no window may cross session boundary.",
+  "training_test_fraction_target": {
+    "train": 0.8,
+    "test": 0.2
+  },
+  "ready_for_preparation_notebook": false,
+  "pending": "Notebook support for segments, second-session video/manual markers and annotations. This CSV is not a standalone firmware recording."
+}

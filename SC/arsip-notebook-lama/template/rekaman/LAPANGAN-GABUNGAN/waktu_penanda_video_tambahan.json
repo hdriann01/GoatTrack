@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-12",
+  "basis": "Koreksi pengguna 2026-11-12: tidak ada ketukan tengah. Hanya pasangan ketukan awal dan akhir; waktu video dikonfirmasi pengguna, timestamp sensor dipilih dari sampel terukur dan sebelumnya dikonfirmasi pengguna.",
+  "video_offset_s": 38095,
+  "switch_on_video_local_s": 36,
+  "switch_time_basis": "Waktu switch dilaporkan pengguna; jeda startup terhadap timer sensor belum diketahui.",
+  "observations": [
+    {
+      "marker_id": "lanjutan_awal",
+      "tap_count": 2,
+      "device_held": true,
+      "second_tap_video_local_s": 74,
+      "video_local_s": 72,
+      "video_time_s": 38167,
+      "sensor_timestamp_ms": 38180610,
+      "source_sensor_timestamp_ms": 35915,
+      "second_tap_source_sensor_timestamp_ms": 37955,
+      "sensor_match_status": "user_confirmed_valid",
+      "first_tap_role": "anchor",
+      "second_tap_role": "check",
+      "second_tap_sensor_timestamp_ms": 38182650,
+      "second_tap_video_time_s": 38169
+    },
+    {
+      "marker_id": "lanjutan_akhir",
+      "tap_count": 2,
+      "device_held": true,
+      "second_tap_video_local_s": 36064,
+      "video_local_s": 36062,
+      "video_time_s": 74157,
+      "sensor_timestamp_ms": 74170090,
+      "source_sensor_timestamp_ms": 36025395,
+      "second_tap_source_sensor_timestamp_ms": 36027275,
+      "sensor_match_status": "user_confirmed_valid",
+      "first_tap_role": "anchor",
+      "second_tap_role": "check",
+      "second_tap_sensor_timestamp_ms": 74171970,
+      "second_tap_video_time_s": 74159
+    }
+  ],
+  "synchronization_validated": true,
+  "validation_basis": "user_manual_confirmation_of_endpoint_taps_with_middle_claim_withdrawn",
+  "withdrawn_middle_observation": {
+    "marker_id": "lanjutan_check",
+    "tap_count": 2,
+    "device_held": false,
+    "second_tap_video_local_s": 24687,
+    "video_local_s": 24685,
+    "video_time_s": 62780,
+    "sensor_timestamp_ms": 62793850,
+    "source_sensor_timestamp_ms": 24649155,
+    "second_tap_source_sensor_timestamp_ms": 24651155,
+    "sensor_match_status": "withdrawn_no_actual_tap",
+    "reason": "Pengguna mengoreksi bahwa tidak ada ketukan tengah; konfirmasi sebelumnya dibatalkan."
+  },
+  "check_coverage": "Pemeriksaan check hanya dekat awal dan akhir; tidak ada penanda independen di tengah rekaman."
+}

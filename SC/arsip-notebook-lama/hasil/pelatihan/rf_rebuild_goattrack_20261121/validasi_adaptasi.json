@@ -1,0 +1,695 @@
+{
+  "training_public_windows": 7102,
+  "development_local_windows": 262,
+  "local_labels": {
+    "Makan/Merumput": 182,
+    "Berjalan": 52,
+    "Tidak Aktif": 28
+  },
+  "trained_local_windows": 0,
+  "local_source": "catatan minimal tiga cuplikan B01 dengan label yang cocok dengan label akhir; data pengembangan dengan keterbatasan sinkronisasi",
+  "local_history_sha256": "74eed08ebd23a4faff6571bd64c7177bc0c7824ba8140577e872b3e6371cbbaf",
+  "local_clip_holdout_sha256": "12d6f1b10f3b425745783e48ea41d657d052f4dbc2375a3411c43e81ec379684",
+  "trials": [
+    {
+      "spec": {
+        "profile": "gerak_acc",
+        "max_depth": 12,
+        "min_leaf": 4,
+        "class_balance": 0.45
+      },
+      "local_weight": 0.0,
+      "public": {
+        "windows": 7102,
+        "accuracy": 0.9184736693889045,
+        "macro_f1": 0.8722534175511942,
+        "balanced_accuracy": 0.8639044964093694,
+        "recall": {
+          "Makan/Merumput": 0.7670886075949367,
+          "Berjalan": 0.9425556858147714,
+          "Tidak Aktif": 0.9670210457799957,
+          "Berlari": 1.0,
+          "Berkelahi": 0.6428571428571429
+        },
+        "confusion_matrix": [
+          [
+            1212,
+            286,
+            82,
+            0,
+            0
+          ],
+          [
+            49,
+            804,
+            0,
+            0,
+            0
+          ],
+          [
+            152,
+            0,
+            4457,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            3,
+            5,
+            0,
+            2,
+            18
+          ]
+        ]
+      },
+      "local_dev": {
+        "accuracy": 0.26717557251908397,
+        "macro_f1_present": 0.24634812782530469,
+        "recall": {
+          "Makan/Merumput": 0.25274725274725274,
+          "Berjalan": 0.19230769230769232,
+          "Tidak Aktif": 0.5
+        }
+      }
+    },
+    {
+      "spec": {
+        "profile": "gerak_acc",
+        "max_depth": 12,
+        "min_leaf": 4,
+        "class_balance": 0.45
+      },
+      "local_weight": 0.5,
+      "public": {
+        "windows": 7102,
+        "accuracy": 0.8111799493100535,
+        "macro_f1": 0.7966538205999376,
+        "balanced_accuracy": 0.8173326474666839,
+        "recall": {
+          "Makan/Merumput": 0.7854430379746835,
+          "Berjalan": 0.9320046893317703,
+          "Tidak Aktif": 0.7977869385983944,
+          "Berlari": 1.0,
+          "Berkelahi": 0.5714285714285714
+        },
+        "confusion_matrix": [
+          [
+            1241,
+            263,
+            76,
+            0,
+            0
+          ],
+          [
+            58,
+            795,
+            0,
+            0,
+            0
+          ],
+          [
+            163,
+            769,
+            3677,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            3,
+            7,
+            0,
+            2,
+            16
+          ]
+        ]
+      },
+      "local_dev": {
+        "accuracy": 0.5,
+        "macro_f1_present": 0.31225124378109453,
+        "recall": {
+          "Makan/Merumput": 0.6648351648351648,
+          "Berjalan": 0.09615384615384616,
+          "Tidak Aktif": 0.17857142857142858
+        }
+      }
+    },
+    {
+      "spec": {
+        "profile": "gerak_acc",
+        "max_depth": 12,
+        "min_leaf": 4,
+        "class_balance": 0.45
+      },
+      "local_weight": 1.5,
+      "public": {
+        "windows": 7102,
+        "accuracy": 0.8004787383835539,
+        "macro_f1": 0.7899773107137282,
+        "balanced_accuracy": 0.8125867423114392,
+        "recall": {
+          "Makan/Merumput": 0.7715189873417722,
+          "Berjalan": 0.9343493552168816,
+          "Tidak Aktif": 0.7856367975699718,
+          "Berlari": 1.0,
+          "Berkelahi": 0.5714285714285714
+        },
+        "confusion_matrix": [
+          [
+            1219,
+            276,
+            85,
+            0,
+            0
+          ],
+          [
+            56,
+            797,
+            0,
+            0,
+            0
+          ],
+          [
+            227,
+            761,
+            3621,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            3,
+            7,
+            0,
+            2,
+            16
+          ]
+        ]
+      },
+      "local_dev": {
+        "accuracy": 0.5572519083969466,
+        "macro_f1_present": 0.3361685084266828,
+        "recall": {
+          "Makan/Merumput": 0.7472527472527473,
+          "Berjalan": 0.09615384615384616,
+          "Tidak Aktif": 0.17857142857142858
+        }
+      }
+    },
+    {
+      "spec": {
+        "profile": "gerak_acc",
+        "max_depth": 10,
+        "min_leaf": 8,
+        "class_balance": 0.45
+      },
+      "local_weight": 0.0,
+      "public": {
+        "windows": 7102,
+        "accuracy": 0.9176288369473388,
+        "macro_f1": 0.8621668251509298,
+        "balanced_accuracy": 0.8631541054790537,
+        "recall": {
+          "Makan/Merumput": 0.7677215189873418,
+          "Berjalan": 0.9390386869871044,
+          "Tidak Aktif": 0.9661531785636798,
+          "Berlari": 1.0,
+          "Berkelahi": 0.6428571428571429
+        },
+        "confusion_matrix": [
+          [
+            1213,
+            285,
+            82,
+            0,
+            0
+          ],
+          [
+            49,
+            801,
+            0,
+            0,
+            3
+          ],
+          [
+            156,
+            0,
+            4453,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            3,
+            5,
+            0,
+            2,
+            18
+          ]
+        ]
+      },
+      "local_dev": {
+        "accuracy": 0.2900763358778626,
+        "macro_f1_present": 0.2646253724436261,
+        "recall": {
+          "Makan/Merumput": 0.2802197802197802,
+          "Berjalan": 0.21153846153846154,
+          "Tidak Aktif": 0.5
+        }
+      }
+    },
+    {
+      "spec": {
+        "profile": "gerak_acc",
+        "max_depth": 10,
+        "min_leaf": 8,
+        "class_balance": 0.45
+      },
+      "local_weight": 0.5,
+      "public": {
+        "windows": 7102,
+        "accuracy": 0.8116023655308364,
+        "macro_f1": 0.8010552801205824,
+        "balanced_accuracy": 0.8225228564337014,
+        "recall": {
+          "Makan/Merumput": 0.7626582278481012,
+          "Berjalan": 0.9378663540445487,
+          "Tidak Aktif": 0.8049468431330007,
+          "Berlari": 1.0,
+          "Berkelahi": 0.6071428571428571
+        },
+        "confusion_matrix": [
+          [
+            1205,
+            296,
+            79,
+            0,
+            0
+          ],
+          [
+            53,
+            800,
+            0,
+            0,
+            0
+          ],
+          [
+            171,
+            728,
+            3710,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            3,
+            6,
+            0,
+            2,
+            17
+          ]
+        ]
+      },
+      "local_dev": {
+        "accuracy": 0.366412213740458,
+        "macro_f1_present": 0.2592236816964399,
+        "recall": {
+          "Makan/Merumput": 0.4725274725274725,
+          "Berjalan": 0.07692307692307693,
+          "Tidak Aktif": 0.21428571428571427
+        }
+      }
+    },
+    {
+      "spec": {
+        "profile": "gerak_acc",
+        "max_depth": 10,
+        "min_leaf": 8,
+        "class_balance": 0.45
+      },
+      "local_weight": 1.5,
+      "public": {
+        "windows": 7102,
+        "accuracy": 0.7997747113489158,
+        "macro_f1": 0.7950173169355951,
+        "balanced_accuracy": 0.8182981045308647,
+        "recall": {
+          "Makan/Merumput": 0.7727848101265823,
+          "Berjalan": 0.9261430246189918,
+          "Tidak Aktif": 0.7854198307658928,
+          "Berlari": 1.0,
+          "Berkelahi": 0.6071428571428571
+        },
+        "confusion_matrix": [
+          [
+            1221,
+            273,
+            86,
+            0,
+            0
+          ],
+          [
+            63,
+            790,
+            0,
+            0,
+            0
+          ],
+          [
+            198,
+            791,
+            3620,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            3,
+            6,
+            0,
+            2,
+            17
+          ]
+        ]
+      },
+      "local_dev": {
+        "accuracy": 0.5190839694656488,
+        "macro_f1_present": 0.32739649031783863,
+        "recall": {
+          "Makan/Merumput": 0.6868131868131868,
+          "Berjalan": 0.11538461538461539,
+          "Tidak Aktif": 0.17857142857142858
+        }
+      }
+    },
+    {
+      "spec": {
+        "profile": "gerak_imu",
+        "max_depth": 12,
+        "min_leaf": 5,
+        "class_balance": 0.45
+      },
+      "local_weight": 0.0,
+      "public": {
+        "windows": 7102,
+        "accuracy": 0.8829907068431427,
+        "macro_f1": 0.7917585894598181,
+        "balanced_accuracy": 0.7809793718309321,
+        "recall": {
+          "Makan/Merumput": 0.7310126582278481,
+          "Berjalan": 0.6987104337631888,
+          "Tidak Aktif": 0.9707094814493382,
+          "Berlari": 0.96875,
+          "Berkelahi": 0.5357142857142857
+        },
+        "confusion_matrix": [
+          [
+            1155,
+            288,
+            137,
+            0,
+            0
+          ],
+          [
+            256,
+            596,
+            0,
+            0,
+            1
+          ],
+          [
+            134,
+            1,
+            4474,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            31,
+            1
+          ],
+          [
+            5,
+            2,
+            0,
+            6,
+            15
+          ]
+        ]
+      },
+      "local_dev": {
+        "accuracy": 0.2099236641221374,
+        "macro_f1_present": 0.20533826638477803,
+        "recall": {
+          "Makan/Merumput": 0.1813186813186813,
+          "Berjalan": 0.17307692307692307,
+          "Tidak Aktif": 0.4642857142857143
+        }
+      }
+    },
+    {
+      "spec": {
+        "profile": "gerak_imu",
+        "max_depth": 12,
+        "min_leaf": 5,
+        "class_balance": 0.45
+      },
+      "local_weight": 0.5,
+      "public": {
+        "windows": 7102,
+        "accuracy": 0.885947620388623,
+        "macro_f1": 0.7861154606737324,
+        "balanced_accuracy": 0.770282138473078,
+        "recall": {
+          "Makan/Merumput": 0.7468354430379747,
+          "Berjalan": 0.6963657678780774,
+          "Tidak Aktif": 0.9707094814493382,
+          "Berlari": 0.9375,
+          "Berkelahi": 0.5
+        },
+        "confusion_matrix": [
+          [
+            1180,
+            261,
+            139,
+            0,
+            0
+          ],
+          [
+            259,
+            594,
+            0,
+            0,
+            0
+          ],
+          [
+            135,
+            0,
+            4474,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            30,
+            2
+          ],
+          [
+            6,
+            2,
+            0,
+            6,
+            14
+          ]
+        ]
+      },
+      "local_dev": {
+        "accuracy": 0.3893129770992366,
+        "macro_f1_present": 0.2269107824333918,
+        "recall": {
+          "Makan/Merumput": 0.532967032967033,
+          "Berjalan": 0.07692307692307693,
+          "Tidak Aktif": 0.03571428571428571
+        }
+      }
+    },
+    {
+      "spec": {
+        "profile": "gerak_imu",
+        "max_depth": 12,
+        "min_leaf": 5,
+        "class_balance": 0.45
+      },
+      "local_weight": 1.5,
+      "public": {
+        "windows": 7102,
+        "accuracy": 0.8836947338777809,
+        "macro_f1": 0.7954492541456755,
+        "balanced_accuracy": 0.7790608733858689,
+        "recall": {
+          "Makan/Merumput": 0.7506329113924051,
+          "Berjalan": 0.675263774912075,
+          "Tidak Aktif": 0.9694076806248644,
+          "Berlari": 1.0,
+          "Berkelahi": 0.5
+        },
+        "confusion_matrix": [
+          [
+            1186,
+            255,
+            139,
+            0,
+            0
+          ],
+          [
+            277,
+            576,
+            0,
+            0,
+            0
+          ],
+          [
+            140,
+            1,
+            4468,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            6,
+            2,
+            0,
+            6,
+            14
+          ]
+        ]
+      },
+      "local_dev": {
+        "accuracy": 0.5763358778625954,
+        "macro_f1_present": 0.30709696261682246,
+        "recall": {
+          "Makan/Merumput": 0.7747252747252747,
+          "Berjalan": 0.19230769230769232,
+          "Tidak Aktif": 0.0
+        }
+      }
+    }
+  ],
+  "selected": {
+    "spec": {
+      "profile": "gerak_acc",
+      "max_depth": 10,
+      "min_leaf": 8,
+      "class_balance": 0.45
+    },
+    "local_weight": 0.0,
+    "public": {
+      "windows": 7102,
+      "accuracy": 0.9176288369473388,
+      "macro_f1": 0.8621668251509298,
+      "balanced_accuracy": 0.8631541054790537,
+      "recall": {
+        "Makan/Merumput": 0.7677215189873418,
+        "Berjalan": 0.9390386869871044,
+        "Tidak Aktif": 0.9661531785636798,
+        "Berlari": 1.0,
+        "Berkelahi": 0.6428571428571429
+      },
+      "confusion_matrix": [
+        [
+          1213,
+          285,
+          82,
+          0,
+          0
+        ],
+        [
+          49,
+          801,
+          0,
+          0,
+          3
+        ],
+        [
+          156,
+          0,
+          4453,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          32,
+          0
+        ],
+        [
+          3,
+          5,
+          0,
+          2,
+          18
+        ]
+      ]
+    },
+    "local_dev": {
+      "accuracy": 0.2900763358778626,
+      "macro_f1_present": 0.2646253724436261,
+      "recall": {
+        "Makan/Merumput": 0.2802197802197802,
+        "Berjalan": 0.21153846153846154,
+        "Tidak Aktif": 0.5
+      }
+    }
+  }
+}

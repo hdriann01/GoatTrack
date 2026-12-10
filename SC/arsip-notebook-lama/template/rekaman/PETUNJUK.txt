@@ -1,0 +1,5 @@
+TEMPLATE AKTIF
+Gunakan LAPANGAN-GABUNGAN sesuai config/sesi.json.
+Penanda, anotasi, dan interval memakai satu session_id.
+Notes boleh kosong; jangan menghapus baris grid saat membersihkannya.
+Riwayat pemeriksaan disimpan sebagai JSON dan tidak dipakai sebagai label baru.

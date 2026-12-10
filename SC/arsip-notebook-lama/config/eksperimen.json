@@ -1,0 +1,17 @@
+{
+  "window_seconds": 5,
+  "overlap_fraction": 0,
+  "target_hz": 25,
+  "max_window_gap_ms": 80,
+  "planned_capture_hours": 20,
+  "max_sync_uncertainty_s": 0.5,
+  "cv_folds": 3,
+  "random_state": 42,
+  "purge_seconds": 5,
+  "cv_jobs": -1,
+  "minimum_fighting_recall": null,
+  "minimum_fighting_precision": null,
+  "evaluation_design": "internal_grouped_holdout",
+  "test_fraction": 0.2,
+  "split_candidates": 128
+}

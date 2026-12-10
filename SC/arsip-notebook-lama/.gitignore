@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+data/**/*.csv
+data/**/*.txt
+data/**/*.mp4
+hasil/**
+tests/_tmp/

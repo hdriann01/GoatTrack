@@ -1,0 +1,74 @@
+{
+  "schema_version": "goattrack.selection.5class.v2",
+  "selected_model": "random_forest",
+  "selection_basis": "validasi leave-one-goat-out Kamminga 2017, Macro-F1 dan balanced accuracy",
+  "frozen_before_test": true,
+  "test_used_for_selection": false,
+  "labels": [
+    "Makan/Merumput",
+    "Berjalan",
+    "Tidak Aktif",
+    "Berlari",
+    "Berkelahi"
+  ],
+  "feature_columns": [
+    "acc_magnitude_median",
+    "acc_magnitude_iqr",
+    "acc_delta_rms",
+    "acc_delta_p90",
+    "acc_dynamic_rms",
+    "acc_dynamic_p90",
+    "acc_covariance_middle",
+    "acc_covariance_largest",
+    "acc_frequency_peak",
+    "acc_frequency_entropy",
+    "acc_autocorr_peak",
+    "acc_autocorr_lag",
+    "acc_band_1_fraction",
+    "acc_band_2_fraction",
+    "acc_band_3_fraction",
+    "acc_band_4_fraction",
+    "acc_band_5_fraction",
+    "acc_gravity_angle_change",
+    "acc_gravity_norm_mean",
+    "acc_magnitude_g_mean",
+    "acc_magnitude_g_std",
+    "acc_magnitude_g_min",
+    "acc_magnitude_g_max",
+    "acc_magnitude_g_rms"
+  ],
+  "versions": {
+    "python": "3.14.6",
+    "numpy": "2.5.0",
+    "pandas": "3.0.3",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "signal_policy": {
+    "acceleration_std_g": 0.008,
+    "gyro_std_dps": 0.5,
+    "minimum_static_fraction": 0.975,
+    "minimum_windows": 120,
+    "static_label": "Tidak Aktif"
+  },
+  "training_csv_sha1": {
+    "G1": "f93ce1381e1dea7bca723ea03f98b048f87ef985",
+    "G2": "be7cefa1e1047809db5431bb868a3d80e87bbe18",
+    "G3": "31dd7a3f1f60e8aaf934b04d01e2969259358338",
+    "G4": "3731fcdf3a4e2b112e3af52d296de55333063dae"
+  },
+  "preparation_folder": "kamminga2017_12xcfde1",
+  "selected_configuration": {
+    "profile": "gerak_acc",
+    "max_depth": 12,
+    "min_leaf": 4,
+    "class_balance": 0.45
+  },
+  "models": {
+    "random_forest": {
+      "file": "random_forest.joblib",
+      "sha256": "da76c405d688b84ddbb2315f349d8b7d467b27680037803fdc4daa83153dc0fd"
+    }
+  }
+}
