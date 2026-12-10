@@ -1,0 +1,104 @@
+{
+  "sumber": "riwayat_pemeriksaan.json dari arsip LAPANGAN-GABUNGAN",
+  "status": "Konfirmasi tim menggunakan video pembanding; video pembanding tidak diperiksa ulang.",
+  "dipakai": [
+    {
+      "window_id": "W000257",
+      "label": "Berkelahi",
+      "arsip": "konfirmasi_dua_kelas.json",
+      "awal_detik": 1285.0
+    },
+    {
+      "window_id": "W000614",
+      "label": "Berlari",
+      "arsip": "konfirmasi_tujuh_window_berlari.json",
+      "awal_detik": 3070.0
+    },
+    {
+      "window_id": "W000694",
+      "label": "Berlari",
+      "arsip": "konfirmasi_tujuh_window_berlari.json",
+      "awal_detik": 3470.0
+    },
+    {
+      "window_id": "W004928",
+      "label": "Berkelahi",
+      "arsip": "konfirmasi_tujuh_window_berkelahi.json",
+      "awal_detik": 24640.0
+    },
+    {
+      "window_id": "W005000",
+      "label": "Berlari",
+      "arsip": "konfirmasi_tujuh_window_berlari.json",
+      "awal_detik": 25000.0
+    },
+    {
+      "window_id": "W005570",
+      "label": "Berlari",
+      "arsip": "konfirmasi_tujuh_window_berlari.json",
+      "awal_detik": 27850.0
+    },
+    {
+      "window_id": "W006181",
+      "label": "Berkelahi",
+      "arsip": "konfirmasi_tujuh_window_berkelahi.json",
+      "awal_detik": 30905.0
+    },
+    {
+      "window_id": "W006254",
+      "label": "Berkelahi",
+      "arsip": "konfirmasi_tujuh_window_berkelahi.json",
+      "awal_detik": 31270.0
+    },
+    {
+      "window_id": "W006394",
+      "label": "Berlari",
+      "arsip": "konfirmasi_tujuh_window_berlari.json",
+      "awal_detik": 31970.0
+    },
+    {
+      "window_id": "W006444",
+      "label": "Berkelahi",
+      "arsip": "konfirmasi_tujuh_window_berkelahi.json",
+      "awal_detik": 32220.0
+    },
+    {
+      "window_id": "W006477",
+      "label": "Berlari",
+      "arsip": "konfirmasi_tujuh_window_berlari.json",
+      "awal_detik": 32385.0
+    },
+    {
+      "window_id": "W006628",
+      "label": "Berkelahi",
+      "arsip": "konfirmasi_tujuh_window_berkelahi.json",
+      "awal_detik": 33140.0
+    },
+    {
+      "window_id": "W006636",
+      "label": "Berlari",
+      "arsip": "konfirmasi_tujuh_window_berlari.json",
+      "awal_detik": 33180.0
+    },
+    {
+      "window_id": "W007024",
+      "label": "Berkelahi",
+      "arsip": "konfirmasi_tujuh_window_berkelahi.json",
+      "awal_detik": 35120.0
+    },
+    {
+      "window_id": "W007068",
+      "label": "Berkelahi",
+      "arsip": "konfirmasi_tujuh_window_berkelahi.json",
+      "awal_detik": 35340.0
+    }
+  ],
+  "dilewati": [
+    {
+      "window_id": "W004913",
+      "label": "Berlari",
+      "arsip": "konfirmasi_dua_kelas.json",
+      "alasan": "jumlah_sampel_tidak_sesuai"
+    }
+  ]
+}

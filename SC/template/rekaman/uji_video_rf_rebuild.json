@@ -1,0 +1,14 @@
+{
+  "basis": "Cuplikan B01 aktual pada 0,5, 2,5 dan 4,5 detik setiap potongan; hanya aktivitas dominan yang terlihat dan pemakai kotak biru dapat diikuti.",
+  "video": "data/rekaman/LAPANGAN-GT00022/GT_00022.mp4",
+  "video_size_bytes": 6994938656,
+  "intervals": [
+    {"start_s": 5520, "end_s": 5560, "label": "Makan/Merumput", "scene": "bak_awal"},
+    {"start_s": 29155, "end_s": 29185, "label": "Tidak Aktif", "scene": "rebah_di_batu"},
+    {"start_s": 29400, "end_s": 29420, "label": "Makan/Merumput", "scene": "pakan_luar"},
+    {"start_s": 31390, "end_s": 31430, "label": "Makan/Merumput", "scene": "bak_tengah"},
+    {"start_s": 32465, "end_s": 32475, "label": "Berjalan", "scene": "lirikan_depan_kandang"},
+    {"start_s": 32675, "end_s": 32710, "label": "Makan/Merumput", "scene": "bak_akhir"},
+    {"start_s": 34640, "end_s": 34645, "label": "Berjalan", "scene": "lewat_rumpun"}
+  ]
+}
