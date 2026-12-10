@@ -1,0 +1,51 @@
+{
+  "latih": {
+    "folder": "Kamminga2017",
+    "interval_ms": 5,
+    "window_acuan": 7102,
+    "berkas": {
+      "G1.csv": [
+        "G1",
+        "f93ce1381e1dea7bca723ea03f98b048f87ef985"
+      ],
+      "G2.csv": [
+        "G2",
+        "be7cefa1e1047809db5431bb868a3d80e87bbe18"
+      ],
+      "G3.csv": [
+        "G3",
+        "31dd7a3f1f60e8aaf934b04d01e2969259358338"
+      ],
+      "G4.csv": [
+        "G4",
+        "3731fcdf3a4e2b112e3af52d296de55333063dae"
+      ]
+    }
+  },
+  "uji": {
+    "folder": "Kamminga2018",
+    "interval_ms": 10,
+    "window_acuan": 7480,
+    "berkas": {
+      "G2-posD.csv": [
+        "fG2",
+        "3fd2b81c68d6980f9d466d4d508bdea7b4766510"
+      ],
+      "G3-posD.csv": [
+        "fG3",
+        "d72c40d27d25291b2b36702de1b55ab8cdb6f92d"
+      ],
+      "G4-posD.csv": [
+        "fG4",
+        "4739d788a68b2a56ba4c266a5a0168cd8f5a69aa"
+      ],
+      "G5-posD.csv": [
+        "fG5",
+        "8ebae1f2e4d905515667bd616fd391d6e179875d"
+      ]
+    }
+  },
+  "sha256_model_lama": "89a7a3f9b23ad6a8626a7bef2aa5a1ffdee85beb62bc9a6d7135870d2fa27107",
+  "sha256_imu_b01": "b1a9719c59c81b3765a93d7a2bd1ecc9bfe59bf672cabe6dc090eed51d014b88",
+  "window_imu_b01": 31
+}
